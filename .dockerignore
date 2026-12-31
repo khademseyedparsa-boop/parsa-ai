@@ -1,2 +1,17 @@
+# Never bake local user data, the Windows runtime or the 0.8B model into the cloud image.
 data/
 models/
+runtime/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.gguf
+*.exe
+.git/
+.gitignore
+.venv/
+venv/
+parsa_*.py
+parsa_*.log
+tests/
