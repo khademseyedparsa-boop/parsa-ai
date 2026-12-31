@@ -1,0 +1,15 @@
+# Local user data / databases (private!)
+data/
+# Models and binaries are downloaded locally or by cloud_build.py
+models/
+runtime/
+# Python caches / logs
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.venv/
+venv/
+# Test artifacts
+parsa_*.py
+parsa_*.log
