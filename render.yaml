@@ -1,0 +1,19 @@
+# Render Blueprint (free plan) for the public web edition of Parsa.
+# Dashboard: New + → Blueprint → connect this repo, or deploy with the Render API.
+services:
+  - type: web
+    name: parsa-ai
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/ping
+    autoDeploy: true
+    envVars:
+      - key: NAVA_CLOUD
+        value: "1"
+      - key: NAVA_NO_BROWSER
+        value: "1"
+      - key: NAVA_THREADS
+        value: "2"
